@@ -3,7 +3,7 @@ module github.com/hamba/statter/v2
 go 1.26.11
 
 require (
-	github.com/VictoriaMetrics/metrics v1.44.1
+	github.com/VictoriaMetrics/metrics v1.45.0
 	github.com/cactus/go-statsd-client/v5 v5.1.0
 	github.com/go4org/hashtriemap v0.0.0-20251130024219-545ba229f689
 	github.com/hamba/logger/v2 v2.10.1
