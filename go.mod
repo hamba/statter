@@ -1,6 +1,6 @@
 module github.com/hamba/statter/v2
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/VictoriaMetrics/metrics v1.44.1
